@@ -1,0 +1,223 @@
+14:25:00.025 [AWT-EventQueue-0] INFO  c.b.actions.EnableBrowserStack - Setting enable browserstack run update
+14:25:08.815 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+14:25:09.075 [AWT-EventQueue-0] INFO  c.b.actions.EnableBrowserStack - Setting enable browserstack run update
+14:25:12.936 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+14:25:20.950 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+14:26:08.917 [AWT-EventQueue-0] INFO  c.b.actions.EnableBrowserStack - Setting enable browserstack run update
+14:26:08.928 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+14:28:47.266 [AWT-EventQueue-0] INFO  c.b.actions.EnableBrowserStack - Setting enable browserstack run update
+22:07:03.273 [AWT-EventQueue-0] INFO  c.b.actions.EnableBrowserStack - Setting enable browserstack run update
+22:07:03.288 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+22:07:03.308 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+22:07:10.845 [AWT-EventQueue-0] INFO  c.b.actions.EnableBrowserStack - Setting enable browserstack run update
+22:07:10.885 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+22:07:10.910 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+22:07:10.925 [AWT-EventQueue-0] INFO  c.b.actions.EnableBrowserStack - Setting enable browserstack run update
+22:10:58.336 [AWT-EventQueue-0] INFO  c.b.actions.EnableBrowserStack - Setting enable browserstack run update
+22:10:58.356 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+22:10:58.376 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+22:10:58.405 [AWT-EventQueue-0] INFO  c.b.actions.EnableBrowserStack - Setting enable browserstack run update
+22:30:56.945 [AWT-EventQueue-0] INFO  c.b.actions.EnableBrowserStack - Setting enable browserstack run update
+22:30:56.964 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+22:30:56.984 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+22:30:57.008 [AWT-EventQueue-0] INFO  c.b.actions.EnableBrowserStack - Setting enable browserstack run update
+22:37:39.931 [ApplicationImpl pooled thread 443] INFO  c.b.l.BrowserStackRunExtension - junit
+22:37:39.931 [ApplicationImpl pooled thread 443] INFO  com.browserstack.utils.Helpers - null
+22:37:39.932 [ApplicationImpl pooled thread 443] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+22:38:27.188 [ApplicationImpl pooled thread 456] INFO  c.b.l.BrowserStackRunExtension - junit
+22:38:27.189 [ApplicationImpl pooled thread 456] INFO  com.browserstack.utils.Helpers - null
+22:38:27.190 [ApplicationImpl pooled thread 456] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+22:39:16.726 [ApplicationImpl pooled thread 442] INFO  c.b.l.BrowserStackRunExtension - junit
+22:39:16.726 [ApplicationImpl pooled thread 442] INFO  com.browserstack.utils.Helpers - null
+22:39:16.727 [ApplicationImpl pooled thread 442] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+22:39:33.888 [ApplicationImpl pooled thread 455] INFO  c.b.l.BrowserStackRunExtension - junit
+22:39:33.888 [ApplicationImpl pooled thread 455] INFO  com.browserstack.utils.Helpers - null
+22:39:33.890 [ApplicationImpl pooled thread 455] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+22:40:37.882 [ApplicationImpl pooled thread 455] INFO  c.b.l.BrowserStackRunExtension - junit
+22:40:37.882 [ApplicationImpl pooled thread 455] INFO  com.browserstack.utils.Helpers - null
+22:40:37.883 [ApplicationImpl pooled thread 455] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+22:40:58.781 [ApplicationImpl pooled thread 458] INFO  c.b.l.BrowserStackRunExtension - junit
+22:40:58.781 [ApplicationImpl pooled thread 458] INFO  com.browserstack.utils.Helpers - null
+22:40:58.783 [ApplicationImpl pooled thread 458] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+22:41:31.414 [ApplicationImpl pooled thread 441] INFO  c.b.l.BrowserStackRunExtension - junit
+22:41:31.414 [ApplicationImpl pooled thread 441] INFO  com.browserstack.utils.Helpers - null
+22:41:31.415 [ApplicationImpl pooled thread 441] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+22:43:03.213 [ApplicationImpl pooled thread 443] INFO  c.b.l.BrowserStackRunExtension - junit
+22:43:03.213 [ApplicationImpl pooled thread 443] INFO  com.browserstack.utils.Helpers - null
+22:43:03.213 [ApplicationImpl pooled thread 443] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+22:43:13.521 [ApplicationImpl pooled thread 458] INFO  c.b.l.BrowserStackRunExtension - junit
+22:43:13.522 [ApplicationImpl pooled thread 458] INFO  com.browserstack.utils.Helpers - null
+22:43:13.524 [ApplicationImpl pooled thread 458] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+22:44:33.182 [ApplicationImpl pooled thread 459] INFO  c.b.l.BrowserStackRunExtension - junit
+22:44:33.182 [ApplicationImpl pooled thread 459] INFO  com.browserstack.utils.Helpers - null
+22:44:33.184 [ApplicationImpl pooled thread 459] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+22:45:21.279 [ApplicationImpl pooled thread 443] INFO  c.b.l.BrowserStackRunExtension - junit
+22:45:21.279 [ApplicationImpl pooled thread 443] INFO  com.browserstack.utils.Helpers - null
+22:45:21.280 [ApplicationImpl pooled thread 443] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+22:45:51.069 [ApplicationImpl pooled thread 460] INFO  c.b.l.BrowserStackRunExtension - junit
+22:45:51.069 [ApplicationImpl pooled thread 460] INFO  com.browserstack.utils.Helpers - null
+22:45:51.071 [ApplicationImpl pooled thread 460] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+22:46:31.182 [ApplicationImpl pooled thread 441] INFO  c.b.l.BrowserStackRunExtension - junit
+22:46:31.182 [ApplicationImpl pooled thread 441] INFO  com.browserstack.utils.Helpers - null
+22:46:31.184 [ApplicationImpl pooled thread 441] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+22:47:26.092 [ApplicationImpl pooled thread 441] INFO  c.b.l.BrowserStackRunExtension - junit
+22:47:26.092 [ApplicationImpl pooled thread 441] INFO  com.browserstack.utils.Helpers - null
+22:47:26.093 [ApplicationImpl pooled thread 441] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+22:47:55.467 [ApplicationImpl pooled thread 462] INFO  c.b.l.BrowserStackRunExtension - junit
+22:47:55.467 [ApplicationImpl pooled thread 462] INFO  com.browserstack.utils.Helpers - null
+22:47:55.468 [ApplicationImpl pooled thread 462] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+22:48:54.357 [ApplicationImpl pooled thread 460] INFO  c.b.l.BrowserStackRunExtension - spring boot
+22:48:54.358 [ApplicationImpl pooled thread 460] INFO  com.browserstack.utils.Helpers - null
+22:49:38.236 [ApplicationImpl pooled thread 441] INFO  c.b.l.BrowserStackRunExtension - spring boot
+22:49:38.236 [ApplicationImpl pooled thread 441] INFO  com.browserstack.utils.Helpers - null
+22:49:54.409 [ApplicationImpl pooled thread 464] INFO  c.b.l.BrowserStackRunExtension - spring boot
+22:49:54.410 [ApplicationImpl pooled thread 464] INFO  com.browserstack.utils.Helpers - null
+22:52:01.623 [ApplicationImpl pooled thread 471] INFO  c.b.l.BrowserStackRunExtension - spring boot
+22:52:01.623 [ApplicationImpl pooled thread 471] INFO  com.browserstack.utils.Helpers - null
+23:04:09.795 [ApplicationImpl pooled thread 476] INFO  c.b.l.BrowserStackRunExtension - spring boot
+23:04:09.796 [ApplicationImpl pooled thread 476] INFO  com.browserstack.utils.Helpers - null
+23:06:41.164 [ApplicationImpl pooled thread 474] INFO  c.b.l.BrowserStackRunExtension - spring boot
+23:06:41.164 [ApplicationImpl pooled thread 474] INFO  com.browserstack.utils.Helpers - null
+23:07:45.408 [ApplicationImpl pooled thread 484] INFO  c.b.l.BrowserStackRunExtension - junit
+23:07:45.408 [ApplicationImpl pooled thread 484] INFO  com.browserstack.utils.Helpers - null
+23:07:45.409 [ApplicationImpl pooled thread 484] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+23:11:16.885 [ApplicationImpl pooled thread 464] INFO  c.b.l.BrowserStackRunExtension - junit
+23:11:16.885 [ApplicationImpl pooled thread 464] INFO  com.browserstack.utils.Helpers - null
+23:11:16.886 [ApplicationImpl pooled thread 464] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+23:13:47.861 [ApplicationImpl pooled thread 500] INFO  c.b.l.BrowserStackRunExtension - junit
+23:13:47.861 [ApplicationImpl pooled thread 500] INFO  com.browserstack.utils.Helpers - null
+23:13:47.863 [ApplicationImpl pooled thread 500] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+23:16:14.927 [ApplicationImpl pooled thread 494] INFO  c.b.l.BrowserStackRunExtension - junit
+23:16:14.927 [ApplicationImpl pooled thread 494] INFO  com.browserstack.utils.Helpers - null
+23:16:14.930 [ApplicationImpl pooled thread 494] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+23:18:14.631 [ApplicationImpl pooled thread 502] INFO  c.b.l.BrowserStackRunExtension - junit
+23:18:14.631 [ApplicationImpl pooled thread 502] INFO  com.browserstack.utils.Helpers - null
+23:18:14.632 [ApplicationImpl pooled thread 502] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+23:23:10.093 [ApplicationImpl pooled thread 504] INFO  c.b.l.BrowserStackRunExtension - junit
+23:23:10.093 [ApplicationImpl pooled thread 504] INFO  com.browserstack.utils.Helpers - null
+23:23:10.095 [ApplicationImpl pooled thread 504] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+23:23:42.003 [ApplicationImpl pooled thread 509] INFO  c.b.l.BrowserStackRunExtension - junit
+23:23:42.003 [ApplicationImpl pooled thread 509] INFO  com.browserstack.utils.Helpers - null
+23:23:42.005 [ApplicationImpl pooled thread 509] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+23:24:38.881 [ApplicationImpl pooled thread 503] INFO  c.b.l.BrowserStackRunExtension - junit
+23:24:38.882 [ApplicationImpl pooled thread 503] INFO  com.browserstack.utils.Helpers - null
+23:24:38.884 [ApplicationImpl pooled thread 503] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+23:24:44.613 [ApplicationImpl pooled thread 511] INFO  c.b.l.BrowserStackRunExtension - junit
+23:24:44.613 [ApplicationImpl pooled thread 511] INFO  com.browserstack.utils.Helpers - null
+23:24:44.614 [ApplicationImpl pooled thread 511] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+23:25:54.489 [ApplicationImpl pooled thread 503] INFO  c.b.l.BrowserStackRunExtension - spring boot
+23:25:54.489 [ApplicationImpl pooled thread 503] INFO  com.browserstack.utils.Helpers - null
+23:26:56.094 [ApplicationImpl pooled thread 512] INFO  c.b.l.BrowserStackRunExtension - spring boot
+23:26:56.095 [ApplicationImpl pooled thread 512] INFO  com.browserstack.utils.Helpers - null
+23:28:45.042 [ApplicationImpl pooled thread 511] INFO  c.b.l.BrowserStackRunExtension - spring boot
+23:28:45.043 [ApplicationImpl pooled thread 511] INFO  com.browserstack.utils.Helpers - null
+23:33:49.441 [AWT-EventQueue-0] INFO  c.b.actions.EnableBrowserStack - Setting enable browserstack run update
+23:33:49.450 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+23:33:49.559 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+23:33:52.017 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+23:33:52.168 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+23:33:53.465 [AWT-EventQueue-0] INFO  c.b.actions.EnableBrowserStack - Setting enable browserstack run update
+23:38:07.707 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+23:38:07.804 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+23:38:14.029 [ApplicationImpl pooled thread 548] INFO  c.b.l.BrowserStackRunExtension - spring boot
+23:38:14.029 [ApplicationImpl pooled thread 548] INFO  com.browserstack.utils.Helpers - null
+23:40:17.351 [ApplicationImpl pooled thread 534] INFO  c.b.l.BrowserStackRunExtension - spring boot
+23:40:17.351 [ApplicationImpl pooled thread 534] INFO  com.browserstack.utils.Helpers - null
+23:43:08.950 [ApplicationImpl pooled thread 552] INFO  c.b.l.BrowserStackRunExtension - spring boot
+23:43:08.951 [ApplicationImpl pooled thread 552] INFO  com.browserstack.utils.Helpers - null
+23:45:32.574 [ApplicationImpl pooled thread 575] INFO  c.b.l.BrowserStackRunExtension - spring boot
+23:45:32.574 [ApplicationImpl pooled thread 575] INFO  com.browserstack.utils.Helpers - null
+23:45:54.334 [ApplicationImpl pooled thread 575] INFO  c.b.l.BrowserStackRunExtension - spring boot
+23:45:54.334 [ApplicationImpl pooled thread 575] INFO  com.browserstack.utils.Helpers - null
+23:48:04.652 [ApplicationImpl pooled thread 577] INFO  c.b.l.BrowserStackRunExtension - spring boot
+23:48:04.652 [ApplicationImpl pooled thread 577] INFO  com.browserstack.utils.Helpers - null
+23:48:45.549 [ApplicationImpl pooled thread 571] INFO  c.b.l.BrowserStackRunExtension - spring boot
+23:48:45.549 [ApplicationImpl pooled thread 571] INFO  com.browserstack.utils.Helpers - null
+23:49:34.534 [ApplicationImpl pooled thread 591] INFO  c.b.l.BrowserStackRunExtension - spring boot
+23:49:34.534 [ApplicationImpl pooled thread 591] INFO  com.browserstack.utils.Helpers - null
+23:50:13.928 [ApplicationImpl pooled thread 596] INFO  c.b.l.BrowserStackRunExtension - spring boot
+23:50:13.928 [ApplicationImpl pooled thread 596] INFO  com.browserstack.utils.Helpers - null
+23:51:22.107 [ApplicationImpl pooled thread 603] INFO  c.b.l.BrowserStackRunExtension - spring boot
+23:51:22.107 [ApplicationImpl pooled thread 603] INFO  com.browserstack.utils.Helpers - null
+23:52:17.961 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+23:52:17.979 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+23:52:32.535 [ApplicationImpl pooled thread 623] INFO  c.b.l.BrowserStackRunExtension - spring boot
+23:52:32.535 [ApplicationImpl pooled thread 623] INFO  com.browserstack.utils.Helpers - null
+23:54:09.714 [ApplicationImpl pooled thread 621] INFO  c.b.l.BrowserStackRunExtension - spring boot
+23:54:09.715 [ApplicationImpl pooled thread 621] INFO  com.browserstack.utils.Helpers - null
+00:00:34.793 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+00:00:34.799 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+00:00:38.078 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+00:00:38.108 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+00:03:25.131 [ApplicationImpl pooled thread 645] INFO  c.b.l.BrowserStackRunExtension - spring boot
+00:03:25.132 [ApplicationImpl pooled thread 645] INFO  com.browserstack.utils.Helpers - null
+00:07:17.641 [ApplicationImpl pooled thread 654] INFO  c.b.l.BrowserStackRunExtension - spring boot
+00:07:17.641 [ApplicationImpl pooled thread 654] INFO  com.browserstack.utils.Helpers - null
+00:16:24.963 [ApplicationImpl pooled thread 694] INFO  c.b.l.BrowserStackRunExtension - spring boot
+00:16:24.963 [ApplicationImpl pooled thread 694] INFO  com.browserstack.utils.Helpers - null
+00:18:34.636 [ApplicationImpl pooled thread 704] INFO  c.b.l.BrowserStackRunExtension - spring boot
+00:18:34.636 [ApplicationImpl pooled thread 704] INFO  com.browserstack.utils.Helpers - null
+00:19:11.079 [ApplicationImpl pooled thread 694] INFO  c.b.l.BrowserStackRunExtension - spring boot
+00:19:11.079 [ApplicationImpl pooled thread 694] INFO  com.browserstack.utils.Helpers - null
+00:20:51.664 [ApplicationImpl pooled thread 702] INFO  c.b.l.BrowserStackRunExtension - spring boot
+00:20:51.664 [ApplicationImpl pooled thread 702] INFO  com.browserstack.utils.Helpers - null
+00:23:28.936 [ApplicationImpl pooled thread 701] INFO  c.b.l.BrowserStackRunExtension - spring boot
+00:23:28.936 [ApplicationImpl pooled thread 701] INFO  com.browserstack.utils.Helpers - null
+00:25:11.782 [ApplicationImpl pooled thread 747] INFO  c.b.l.BrowserStackRunExtension - spring boot
+00:25:11.782 [ApplicationImpl pooled thread 747] INFO  com.browserstack.utils.Helpers - null
+00:26:47.087 [AWT-EventQueue-0] INFO  c.b.actions.EnableBrowserStack - Setting enable browserstack run update
+00:26:47.136 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+00:26:47.178 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+00:26:47.249 [AWT-EventQueue-0] INFO  c.b.actions.EnableBrowserStack - Setting enable browserstack run update
+00:27:08.315 [ApplicationImpl pooled thread 759] INFO  c.b.l.BrowserStackRunExtension - spring boot
+00:27:08.315 [ApplicationImpl pooled thread 759] INFO  com.browserstack.utils.Helpers - null
+00:27:47.290 [AWT-EventQueue-0] INFO  c.b.actions.EnableBrowserStack - Setting enable browserstack run update
+00:27:47.308 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+00:28:43.186 [ApplicationImpl pooled thread 772] INFO  c.b.l.BrowserStackRunExtension - spring boot
+00:28:43.186 [ApplicationImpl pooled thread 772] INFO  com.browserstack.utils.Helpers - null
+00:29:58.670 [ApplicationImpl pooled thread 779] INFO  c.b.l.BrowserStackRunExtension - spring boot
+00:29:58.670 [ApplicationImpl pooled thread 779] INFO  com.browserstack.utils.Helpers - null
+00:31:28.067 [ApplicationImpl pooled thread 780] INFO  c.b.l.BrowserStackRunExtension - spring boot
+00:31:28.067 [ApplicationImpl pooled thread 780] INFO  com.browserstack.utils.Helpers - null
+00:32:04.599 [ApplicationImpl pooled thread 797] INFO  c.b.l.BrowserStackRunExtension - spring boot
+00:32:04.599 [ApplicationImpl pooled thread 797] INFO  com.browserstack.utils.Helpers - null
+00:32:35.313 [ApplicationImpl pooled thread 784] INFO  c.b.l.BrowserStackRunExtension - spring boot
+00:32:35.314 [ApplicationImpl pooled thread 784] INFO  com.browserstack.utils.Helpers - null
+00:36:53.476 [ApplicationImpl pooled thread 801] INFO  c.b.l.BrowserStackRunExtension - spring boot
+00:36:53.477 [ApplicationImpl pooled thread 801] INFO  com.browserstack.utils.Helpers - null
+00:38:11.998 [ApplicationImpl pooled thread 810] INFO  c.b.l.BrowserStackRunExtension - spring boot
+00:38:11.998 [ApplicationImpl pooled thread 810] INFO  com.browserstack.utils.Helpers - null
+00:40:11.759 [AWT-EventQueue-0] INFO  c.b.actions.EnableBrowserStack - Setting enable browserstack run update
+00:40:11.766 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+00:40:11.785 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+00:40:11.797 [AWT-EventQueue-0] INFO  c.b.actions.EnableBrowserStack - Setting enable browserstack run update
+00:41:20.166 [AWT-EventQueue-0] INFO  c.b.actions.EnableBrowserStack - Setting enable browserstack run update
+00:41:20.175 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+00:41:20.182 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+00:41:20.190 [AWT-EventQueue-0] INFO  c.b.actions.EnableBrowserStack - Setting enable browserstack run update
+00:41:41.990 [AWT-EventQueue-0] INFO  c.b.actions.EnableBrowserStack - Setting enable browserstack run update
+00:41:42.001 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+00:41:42.011 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+00:41:42.020 [AWT-EventQueue-0] INFO  c.b.actions.EnableBrowserStack - Setting enable browserstack run update
+00:42:50.811 [AWT-EventQueue-0] INFO  c.b.actions.EnableBrowserStack - Setting enable browserstack run update
+00:42:50.822 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+00:42:50.829 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+00:42:50.848 [AWT-EventQueue-0] INFO  c.b.actions.EnableBrowserStack - Setting enable browserstack run update
+00:42:59.399 [AWT-EventQueue-0] INFO  c.b.actions.EnableBrowserStack - Setting enable browserstack run update
+00:42:59.416 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+00:42:59.437 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+00:42:59.459 [AWT-EventQueue-0] INFO  c.b.actions.EnableBrowserStack - Setting enable browserstack run update
+00:46:06.428 [ApplicationImpl pooled thread 810] INFO  c.b.l.BrowserStackRunExtension - spring boot
+00:46:06.428 [ApplicationImpl pooled thread 810] INFO  com.browserstack.utils.Helpers - null
+00:46:25.584 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+00:46:25.612 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+00:46:26.909 [AWT-EventQueue-0] INFO  c.b.actions.EnableBrowserStack - Setting enable browserstack run update
+00:46:26.920 [AWT-EventQueue-0] INFO  c.b.actions.EnableBrowserStack - Setting enable browserstack run update
+00:46:35.978 [AWT-EventQueue-0] INFO  c.b.actions.EnableBrowserStack - Setting enable browserstack run update
+00:46:35.994 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+00:46:36.021 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+00:46:36.045 [AWT-EventQueue-0] INFO  c.b.actions.EnableBrowserStack - Setting enable browserstack run update
+00:47:08.090 [ApplicationImpl pooled thread 857] INFO  c.b.l.BrowserStackRunExtension - spring boot
+00:47:08.090 [ApplicationImpl pooled thread 857] INFO  com.browserstack.utils.Helpers - null
+00:47:31.516 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+00:47:31.525 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
